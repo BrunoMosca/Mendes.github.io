@@ -19,7 +19,47 @@
     <script src="js/jquery-2.1.3.min.js"></script>
     <script src="js/modernizr.custom.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <!-- BMM  -->
+    <style>
+      /* Forçar o tamanho exato e a proporção em todos os itens do portfólio */
+      .item a {
+        display: block;
+        width: 309.66px;
+        height: 206.44px;
+        max-width: 100%; /* Para não fugir do ecrã no telemóvel */
+        overflow: hidden;
+        position: relative;
+        border-radius: 4px; /* Opcional: cantos ligeiramente arredondados */
+        background-color: #f8f8f8 !important;/* Fundo cinza para imagens com transparência */
+        border-radius: 4px;
+      }
+
+      .item img {
+        /* CORREÇÃO PARA LOGÓTIPOS: Mostra a imagem INTEIRA sem cortar */
+        width: auto !important;
+        height: auto !important;
+        max-width: 90% !important;  /* Dá um pequeno respiro nas laterais */
+        max-height: 90% !important; /* Dá um pequeno respiro no topo/fundo */
+        
+        object-fit: contain !important; /* Garante que nada é cortado */
+        object-position: center !important;
+        
+        display: block;
+        margin: 0 auto;
+      }
+
+      /* Caso queiras que o Brasão do Exército apareça inteiro sem ser cortado */
+      /* Remove as linhas abaixo se preferires que ele preencha o retângulo todo */
+      .item[data-groups*="Army"] img {
+        object-fit: contain; 
+        padding: 10px; /* Dá um pequeno respiro à volta do brasão */
+      }
+
+      /* Ajuste para o texto que aparece em cima da imagem (Hover) */
+      .item .info {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
   </head>
 
   <body class="material-template">
@@ -45,16 +85,16 @@
             <!-- Main menu -->
             <ul id="nav" class="site-main-menu">
               <li>
-                <a class="pt-trigger" href="index.html#home">Início</a>
+                <a class="pt-trigger" href="index.html#home">Home</a>
               </li>
               <li>
-                <a class="pt-trigger" href="index.html#resume">Currículo</a>
+                <a class="pt-trigger" href="index.html#resume">Curriculum Vitae</a>
               </li>
               <li>
-                <a class="pt-trigger" href="index.html#services">Serviços</a>
+                <a class="pt-trigger" href="index.html#services">Services</a>
               </li>
               <li>
-                <a class="pt-trigger" href="index.html#portfolio">Portfólio</a>
+                <a class="pt-trigger" href="index.html#portfolio">Experience</a>
               </li>
             </ul>
             <!-- /Main menu -->
@@ -171,34 +211,36 @@
                     <div class="col-sm-6 col-md-6 col-lg-6">
                       <div class="block">
                         <div class="block-title">
-                          <h3>Educação</h3>
+                          <h3>Education</h3>
                         </div>
 
                         <div class="timeline">
                           <!-- Education 1 -->
                           <div class="timeline-item">
-                            <h4 class="item-title">Specialization Course</h4>
-                            <span class="item-period">2010</span>
-                            <span class="item-small">Apple Inc.</span>
-                            <p class="item-description">Mauris magna sapien, pharetra consectetur fringilla vitae, interdum sed tortor.</p>
+                            <h4 class="item-title">DIPLOMA IN COMPUTER ENGINEERING</h4>
+                            <span class="item-period">01.2007 – 2015</span>
+                            <span class="item-small">Polytechnic Institute of Tomar, Portuga.</span>
+                            <p class="item-description"> Skills in analysis, planning, flexibility, autonomy, project management, and teamwork..</p>
                           </div>
                           <!-- / Education 1 -->
-
+                          <div class="block-title">
+                           <h3>Certificates</h3>
+                          </div>
                           <!-- Education 2 -->
                           <div class="timeline-item">
-                            <h4 class="item-title">Specialization Course</h4>
-                            <span class="item-period">2010</span>
-                            <span class="item-small">Apple Inc.</span>
-                            <p class="item-description">Mauris magna sapien, pharetra consectetur fringilla vitae, interdum sed tortor.</p>
+                            <h4 class="item-title">Umbraco CMS</h4>
+                            <span class="item-period">2021</span>
+                            <span class="item-small">Umbraco Inc.</span>
+                            <p class="item-description"> Templates - the “Razor” HTML page templates (ASP.NET MVC)</p>
                           </div>
                           <!-- / Education 2 -->
 
                           <!-- Education 3 -->
                           <div class="timeline-item">
-                            <h4 class="item-title">Specialization Course</h4>
-                            <span class="item-period">2010</span>
-                            <span class="item-small">Apple Inc.</span>
-                            <p class="item-description">Mauris magna sapien, pharetra consectetur fringilla vitae, interdum sed tortor.</p>
+                            <h4 class="item-title">Web Professionals </h4>
+                            <span class="item-period">2020</span>
+                            <span class="item-small">Web Professionals GmbH </span>
+                            <p class="item-description">Implementation of sophisticated front-end solutions </p>
                           </div>
                           <!-- / Education 3 -->
                         </div>
@@ -208,34 +250,34 @@
                     <div class="col-sm-6 col-md-6 col-lg-6">
                       <div class="block">
                         <div class="block-title">
-                          <h3>Experiência Profissional</h3>
+                          <h3>Certificates</h3>
                         </div>
                             <!-- eu modei aqui o Experience 1 , Experience 2 e o Experience 3-->
                         <div class="timeline">
                           <!-- Experience 1 -->
                           <div class="timeline-item">
-                            <h4 class="item-title">Developer</h4>
-                            <span class="item-period">Dec 2012 - Current</span>
-                            <span class="item-small">Web Agency</span>
+                            <h4 class="item-title">Salesforce Developer </h4>
+                            <span class="item-period">01.2022 - 04.2025</span>
+                            <span class="item-small">Livit AG, Zürich</span>
                             <p class="item-description">Salesforce developer with several years of experience </p>
                           </div>
                           <!-- / Experience 1 -->
 
                           <!-- Experience 2 -->
                           <div class="timeline-item">
-                            <h4 class="item-title">Salesforce developer</h4>
-                            <span class="item-period">Dec 2011 - Nov 2012</span>
-                            <span class="item-small">Apple Inc.</span>
-                            <p class="item-description">Salesforce developer with several years of experience </p>
+                            <h4 class="item-title">Umbraco developer</h4>
+                            <span class="item-period"> 01.2021 -  10.2021</span>
+                            <span class="item-small">Multi Digita, Buchs</span>
+                            <p class="item-description">Development and maintenance of Umbraco websites </p>
                           </div>
                           <!-- / Experience 2 -->
 
                           <!-- Experience 3 -->
                           <div class="timeline-item">
-                            <h4 class="item-title">Graphic Designer</h4>
-                            <span class="item-period">Jan 2010 - Dec 2011</span>
+                            <h4 class="item-title">Salesforce developer und Spezialist IT support</h4>
+                            <span class="item-period">05.2020 – 11.2020</span>
                             <span class="item-small">Apple Inc.</span>
-                            <p class="item-description">Salesforce developer with several years of experience </p>
+                            <p class="item-description">Developed Salesforce (Apex Class, Apex Trigger, Visualforce Page, Heroku, and others).</p>
                           </div>
                           <!-- / Experience 3 -->
                         </div>
@@ -247,23 +289,23 @@
                     <div class="col-sm-6 col-md-6 col-lg-6">
                       <div class="block">
                         <div class="block-title">
-                          <h3>Design <span>Skills</span></h3>
+                          <h3>Developer <span>Skills</span></h3>
                         </div>
 
                         <div class="skills-info">
-                          <h4>Web Design</h4>                               
+                          <h4>Apex</h4>                               
                           <div class="skill-container">
-                            <div class="skill-percentage skill-1"></div>
+                            <div class="skill-percentage skill-9"></div>
                           </div>
 
-                          <h4>Graphic Design</h4>
+                          <h4>SOQL</h4>
                           <div class="skill-container">
-                            <div class="skill-percentage skill-2"></div>
+                            <div class="skill-percentage skill-9"></div>
                           </div>
 
-                          <h4>Print Design</h4>
+                          <h4>Java</h4>
                           <div class="skill-container">
-                            <div class="skill-percentage skill-3"></div>
+                            <div class="skill-percentage skill-7"></div>
                           </div> 
                         </div>
 
@@ -287,7 +329,7 @@
                             <div class="skill-percentage skill-5"></div>
                           </div>
 
-                          <h4>jQuery</h4>
+                          <h4>ITIL</h4>
                           <div class="skill-container">
                             <div class="skill-percentage skill-6"></div>
                           </div> 
@@ -302,7 +344,8 @@
                     <div class="col-sm-12 col-md-12 col-lg-12">
                       <div class="block">
                         <div class="center download-resume">
-                          <a href="cv/resume.pdf" class="btn btn-secondary" target="_blank">Download Currículo</a>
+                          <a href="cv/BM Lebenslauf 2025 EN.pdf" class="btn btn-secondary" target="_blank">Download CV English</a>
+                          <a href="cv/BM Lebenslauf 2026DE.pdf" class="btn btn-secondary" target="_blank">Download CV German </a>
                         </div>
                       </div>
                     </div>
@@ -319,14 +362,14 @@
             <section class="pt-page" data-id="services">
               <div class="section-inner custom-page-content">
                 <div class="page-header color-1">
-                  <h2>Serviços Prestados</h2>
+                  <h2>Services Provided</h2>
                 </div>
                 <div class="page-content">
                   <!-- My Services -->
                   <div class="row">
                     <div class="col-sm-12 col-md-12">
                       <div class="block-title">
-                        <h3>Sou <span>boa em...</span></h3>
+                        <h3>I'm <span>good at...</span></h3>
                       </div>
                     </div>
 
@@ -338,7 +381,7 @@
                             <img src="images/service/web_design_icon.png" alt="Responsive Design" class="mCS_img_loaded">
                           </div>
                           <h4>Web Design</h4>
-                          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+                          <p>Good design isn't just about what you see—it's about how it works. I turn ideas into intuitive digital experiences.</p>
                         </div>
                       </div>
                     </div>
@@ -347,10 +390,10 @@
                       <div class="service-block"> 
                         <div class="service-info">
                           <div class="service-image">
-                            <img src="images/service/photography_icon.png" alt="Photography" class="mCS_img_loaded">
+                            <img src="images/service/developer.webp" alt="Photography" class="mCS_img_loaded">
                           </div>
-                          <h4>Photography</h4>
-                          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+                          <h4>Developer</h4>
+                          <p>I turn coffee into code and ideas into functional apps. I specialize in building the engine that powers the web. </p>
                         </div>
                       </div>
                     </div>
@@ -362,7 +405,7 @@
                             <img src="images/service/creativity_icon.png" alt="Creativity" class="mCS_img_loaded">
                           </div>
                           <h4>Management</h4>
-                          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+                          <p>Leadership isn’t about being in charge; it’s about taking care of those under our charge. Focused on results and team growth.</p>
                         </div>
                       </div>
                     </div>
@@ -374,7 +417,7 @@
                             <img src="images/service/advetising_icon.png" alt="Advetising" class="mCS_img_loaded">
                           </div>
                           <h4>Advertising</h4>
-                          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+                          <p>I build the platform, optimize the code, and attract the audience. A comprehensive 360° solution for Design, Development, and Advertising for your business.</p>
                         </div>
                       </div>
                     </div>
@@ -382,6 +425,7 @@
                   <!-- End of My Services -->
 
                   <!-- Clients -->
+                  <!--
                   <div class="row">
                     <div class="col-sm-12 col-md-12">
                       <div class="block-title">
@@ -426,9 +470,11 @@
 
                     </div>
                   </div>
+                -->
                   <!-- End of Clients -->
 
                   <!-- Testimonials -->
+                   <!--
                   <div class="row">
                     <div class="col-sm-12 col-md-12">
                       <div class="block-title">
@@ -437,86 +483,78 @@
 
 
                       <div class="testimonials owl-carousel block">
-                        <!-- Testimonial 1 -->
+                        
                         <div class="testimonial-item">
-                          <!-- Testimonial Author -->
+                         
                           <div class="testimonial-credits">
-                            <!-- Picture -->
+                            
                             <div class="testimonial-picture">
                               <img src="images/testimonials/testimonial_photo_1.jpg" alt="">
                             </div>              
-                            <!-- /Picture -->
-                            <!-- Testimonial author information -->
+                            
+                            
                             <div class="testimonial-author-info">
                               <p class="testimonial-author">Maria Richardson</p>
                               <p class="testimonial-firm">Lindsley's Lumber</p>
                             </div>
                           </div>
-                          <!-- /Testimonial author information -->
-                          <!-- Testimonial Content -->
+                          
                           <div class="testimonial-content">
                             <div class="testimonial-text">
                               <p>"Phasellus eu nunc tincidunt, ultricies elit vitae, pretium eros. Sed sed ipsum sed massa."</p>
                             </div>
                           </div>            
-                          <!-- /Testimonial Content -->                
+                                         
                         </div>
-                        <!-- End of Testimonial 1 -->
 
-                        <!-- Testimonial 2 -->
                         <div class="testimonial-item">
-                          <!-- Testimonial Author -->
+                          
                           <div class="testimonial-credits">
-                            <!-- Picture -->
+                            
                             <div class="testimonial-picture">
                               <img src="images/testimonials/testimonial_photo_2.jpg" alt="">
                             </div>              
-                            <!-- /Picture -->
-                            <!-- Testimonial author information -->
+                            
                             <div class="testimonial-author-info">
                               <p class="testimonial-author">John Doe</p>
                               <p class="testimonial-firm">Apple Inc.</p>
                             </div>
                           </div>
-                          <!-- /Testimonial author information -->
-                          <!-- Testimonial Content -->
+                          
                           <div class="testimonial-content">
                             <div class="testimonial-text">
                               <p>"Vivamus porta dapibus tristique. Suspendisse et arcu eget nisi convallis eleifend nec ac lorem.</p>
                             </div>
                           </div>            
-                          <!-- /Testimonial Content -->                
+                          >                
                         </div>
-                        <!-- End of Testimonial 2 -->
-
-                        <!-- Testimonial 3 -->
+                       
                         <div class="testimonial-item">
-                          <!-- Testimonial Author -->
+                          
                           <div class="testimonial-credits">
-                            <!-- Picture -->
+                            
                             <div class="testimonial-picture">
                               <img src="images/testimonials/testimonial_photo_3.jpg" alt="">
                             </div>              
-                            <!-- /Picture -->
-                            <!-- Testimonial author information -->
+                            
                             <div class="testimonial-author-info">
                               <p class="testimonial-author">George McQueen</p>
                               <p class="testimonial-firm">Harmony House</p>
                             </div>
                           </div>
-                          <!-- /Testimonial author information -->
-                          <!-- Testimonial Content -->
+                          
                           <div class="testimonial-content">
                             <div class="testimonial-text">
                               <p>"Aliquam congue auctor lectus sed fermentum. Nulla ultricies tellus quis sapien lacinia egestas."</p>
                             </div>
                           </div>            
-                          <!-- /Testimonial Content -->                
+                                         
                         </div>
-                        <!-- End of Testimonial 3 -->
+                        
                       </div>
                     </div>
                   </div>
+                -->
                   <!-- End of Tesimonials -->
                 </div>
               </div>
@@ -528,7 +566,7 @@
             <section class="pt-page" data-id="portfolio">
               <div class="section-inner custom-page-content">
                 <div class="page-header color-1">
-                  <h2>Portfólio</h2>
+                  <h2>Professional Experience</h2>
                 </div>
                 <div class="page-content">
 
@@ -538,178 +576,133 @@
                     <!-- Portfolio filter -->
                     <ul id="portfolio_filters" class="portfolio-filters">
                       <li class="active">
-                        <a class="filter btn btn-sm btn-link active" data-group="all">Tudo</a>
+                        <a class="filter btn btn-sm btn-link active" data-group="all">Everything</a>
+                      </li>
+                        <li>
+                        <a class="filter btn btn-sm btn-link" data-group="SD">Developer</a>
                       </li>
                       <li>
                         <a class="filter btn btn-sm btn-link" data-group="media">Web Design</a>
                       </li>
                       <li>
-                        <a class="filter btn btn-sm btn-link" data-group="illustration">SEO</a>
+                        <a class="filter btn btn-sm btn-link" data-group="Army">Army</a>
                       </li>
-                      <li>
-                        <a class="filter btn btn-sm btn-link" data-group="video">Programação</a>
-                      </li>
+
                     </ul>
                     <!-- End of Portfolio filter -->
 
-                    <!-- Portfolio Grid -->
+                    <!-- Portfolio Grid  -->
+                     <!-- RI3 -->
                     <div id="portfolio_grid" class="portfolio-grid portfolio-masonry masonry-grid-3">
-
-                      <!-- Portfolio Item 1 -->
-                      <figure class="item" data-groups='["all", "media"]'>
-                        <a href="images/portfolio/full/3.jpg" class="lightbox" title="Duis Eu Eros Viverra">
-                          <img src="images/portfolio/1.jpg" alt="">
+                      <figure class="item" data-groups='["all", "Army"]'>
+                        <a href="images/portfolio/full/Regimento de Infantaria 3.webp" class="lightbox" title=" Sargento">
+                          <img src="images/portfolio/Regimento de Infantaria 3.webp" alt="Brasão Regimento de Infantaria 3">
+                          <div class="info">
+                            <h5 class="name">Regimento de Infantaria 3</h5>
+                            <small class="category">Army(Sergeant)</small>                            
+                            <i class="fa fa-file-text-o">Sargento </i>
+                          </div>
+                        </a>
+                      </figure>
+                      <!-- /RI3 -->
+                       <!-- Ralis -->
+                      <figure class="item" data-groups='["all", "Army"]'>
+                        <a href="images/portfolio/full/Batalhão do Serviço de Transportes.jpg" class="lightbox" title=" Sargento">
+                          <img src="images/portfolio/Batalhão do Serviço de Transportes.jpg" alt="">
                           <div>
-                            <h5 class="name">Project Name</h5>
+                            <h5 class="name">Batalhão do Serviço de Transportes </h5>
+                            <small class="category">Army(Sergeant)</small>                            
+                            <i class="fa fa-file-text-o"> Sargento </i>
+                          </div>
+                        </a>
+                      </figure>
+                      <!-- /Ralis -->
+                       <!-- SM -->
+                      <figure class="item" data-groups='["all", "Army"]'>
+                        <a href="images/portfolio/full/Campo Militar de Santa Margarida.jpg" class="lightbox" title=" Sargento">
+                          <img src="images/portfolio/Campo Militar de Santa Margarida.jpg" alt="">
+                          <div>
+                            <h5 class="name">Campo Militar de Santa Margarida</h5>
+                            <small class="category">Army(Sergeant)</small>                            
+                            <i class="fa fa-file-text-o">  Sargento </i>
+                          </div>
+                        </a>
+                      </figure>
+                      <!-- /SM -->
+                       <!-- Multi Digita -->
+                      <figure class="item" data-groups='["all", "media", "SD"]'>
+                        <a href="images/portfolio/full/Multi Digita.PNG" class="lightbox" title="Web and C#">
+                          <img src="images/portfolio/Multi Digita.PNG" alt="">
+                          <div>
+                            <h5 class="name">Multi Digita</h5>
                             <small>Media</small>
-                            <i class="fa fa-file-text-o"></i>
+                            <i class="fa fa-file-text-o">Web and C#</i>
                           </div>
                         </a>
                       </figure>
-                      <!-- /Portfolio Item 1 -->
-
-                      <!-- Portfolio Item 2 -->
-                      <figure class="item" data-groups='["all", "video"]'>
-                        <a href="https://player.vimeo.com/video/97102654?autoplay=1" title="Praesent Dolor Ex" class="lightbox mfp-iframe">
-                          <img src="images/portfolio/2.jpg" alt="">
+                      <!-- /Multi Digita -->
+                      <!-- Orbcom -->
+                      <figure class="item" data-groups='["all", "SD"]'>
+                        <a href="images/portfolio/full/Orbcom.png" class="lightbox" title="Salesforce developer">
+                          <img src="images/portfolio/Orbcom.png" alt="">
                           <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Video</small>
-                            <i class="fa fa-video-camera"></i>
+                            <h5 class="name">Orbcom</h5>
+                            <small>Developer</small>
+                            <i class="fa fa-file-text-o">Salesforce developer</i>
                           </div>
                         </a>
                       </figure>
-                      <!-- /Portfolio Item 2 -->
-
-                      <!-- Portfolio Item 3 -->
-                      <figure class="item" data-groups='["all","illustration"]'>
-                        <a href="images/portfolio/full/3.jpg" class="lightbox" title="Duis Eu Eros Viverra">
-                          <img src="images/portfolio/3.jpg" alt="">
+                      <!-- /Orbcom-->
+                      <!-- Paul Stricker -->
+                      <figure class="item" data-groups='["all", "SD"]'>
+                        <a href="images/portfolio/full/Paul Stricker.JPG" class="lightbox" title="Salesforce developer">
+                          <img src="images/portfolio/Paul Stricker.jpg" alt="">
                           <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Illustration</small>
-                            <i class="fa fa-image"></i>
+                            <h5 class="name">Paul Stricker</h5>
+                            <small>Developer</small>
+                            <i class="fa fa-file-text-o">Salesforce developer</i>
                           </div>
                         </a>
                       </figure>
-                      <!-- /Portfolio Item 3 -->
-
-                      <!-- Portfolio Item 4 -->
-                      <figure class="item" data-groups='["all", "media"]'>
-                        <a href="images/portfolio/full/4.jpg" class="lightbox" title="Duis Eu Eros Viverra">
-                          <img src="images/portfolio/4.jpg" alt="">
+                      <!-- /Paul Stricker-->
+                       <!-- Livit AG -->
+                      <figure class="item" data-groups='["all", "SD"]'>
+                        <a href="images/portfolio/full/Livit AG.JPG" class="lightbox" title="Salesforce developer">
+                          <img src="images/portfolio/Livit AG.jpg" alt="">
                           <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Media</small>
-                            <i class="fa fa-file-text-o"></i>
+                            <h5 class="name">Livit AG</h5>
+                            <small>Developer</small>
+                            <i class="fa fa-file-text-o">Salesforce developer</i>
                           </div>
                         </a>
                       </figure>
-                      <!-- /Portfolio Item 4 -->
-
-                      <!-- Portfolio Item 5 -->
-                      <figure class="item" data-groups='["all", "illustration"]'>
-                        <a href="images/portfolio/full/5.jpg" class="lightbox" title="Aliquam Condimentum Magna Rhoncus">
-                          <img src="images/portfolio/5.jpg" alt="">
+                      <!-- /Livit AG-->
+                       <!-- Fondsdepot Bank-->
+                       <figure class="item" data-groups='["all", "SD"]'>
+                        <a href="images/portfolio/full/Fondsdepot Bank.png" class="lightbox" title="Salesforce developer">
+                          <img src="images/portfolio/Fondsdepot Bank.png" alt="">
                           <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Illustration</small>
-                            <i class="fa fa-image"></i>
+                            <h5 class="name">Fondsdepot Bank</h5>
+                            <small>Developer</small>
+                            <i class="fa fa-file-text-o">Salesforce developer + Admin</i>
                           </div>
                         </a>
                       </figure>
-                      <!-- /Portfolio Item 5 -->
-
-                      <!-- Portfolio Item 6 -->
-                      <figure class="item" data-groups='["all", "media"]'>
-                        <a href="images/portfolio/full/6.jpg" class="lightbox" title="Duis Eu Eros Viverra">
-                          <img src="images/portfolio/6.jpg" alt="">
+                      <!-- /Fondsdepot Bank-->
+                      <!-- ActOne-->
+                       <figure class="item" data-groups='["all", "SD"]'>
+                        <a href="images/portfolio/full/ActOne.JPG" class="lightbox" title="Salesforce developer">
+                          <img src="images/portfolio/ActOne.jpg" alt="">
                           <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Media</small>
-                            <i class="fa fa-file-text-o"></i>
+                            <h5 class="name">ActOne</h5>
+                            <small>Developer</small>
+                            <i class="fa fa-file-text-o">Salesforce developer</i>
                           </div>
                         </a>
                       </figure>
-                      <!-- /Portfolio Item 6 -->
+                      <!-- /ActOne-->
 
-                      <!-- Portfolio Item 7 -->
-                      <figure class="item" data-groups='["all", "video"]'>
-                        <a href="https://player.vimeo.com/video/97102654?autoplay=1" title="Nulla Facilisi" class="lightbox mfp-iframe">
-                          <img src="images/portfolio/7.jpg" alt="">
-                          <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Video</small>
-                            <i class="fa fa-video-camera"></i>
-                          </div>
-                        </a>
-                      </figure>
-                      <!-- /Portfolio Item 7 -->
-
-                      <!-- Portfolio Item 8 -->
-                      <figure class="item" data-groups='["all",  "media"]'>
-                       <a href="images/portfolio/full/1.jpg" class="lightbox" title="Duis Eu Eros Viverra">
-                          <img src="images/portfolio/8.jpg" alt="">
-                          <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Media</small>
-                            <i class="fa fa-file-text-o"></i>
-                          </div>
-                        </a>
-                      </figure>
-                      <!-- /Portfolio Item 8 -->
-
-                      <!-- Portfolio Item 9 -->
-                      <figure class="item" data-groups='["all","illustration"]'>
-                        <a href="images/portfolio/full/9.jpg" class="lightbox" title="Mauris Neque Dolor">
-                          <img src="images/portfolio/9.jpg" alt="">
-                          <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Illustration</small>
-                            <i class="fa fa-image"></i>
-                          </div>
-                        </a>
-                      </figure>
-                      <!-- /Portfolio Item 9 -->
-
-                      <!-- Portfolio Item 10 -->
-                      <figure class="item" data-groups='["all", "video"]'>
-                        <a href="https://player.vimeo.com/video/97102654?autoplay=1" title="Donec Lectus Arcu" class="lightbox mfp-iframe">
-                          <img src="images/portfolio/10.jpg" alt="">
-                          <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Video</small>
-                            <i class="fa fa-video-camera"></i>
-                          </div>
-                        </a>
-                      </figure>
-                      <!-- /Portfolio Item 10 -->
-
-                      <!-- Portfolio Item 11 -->
-                      <figure class="item" data-groups='["all","illustration"]'>
-                        <a href="images/portfolio/full/11.jpg" class="lightbox" title="Duis Eu Eros Viverra">
-                          <img src="images/portfolio/11.jpg" alt="">
-                          <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Illustration</small>
-                            <i class="fa fa-image"></i>
-                          </div>
-                        </a>
-                      </figure>
-                      <!-- /Portfolio Item 11 -->
-
-                      <!-- Portfolio Item 12 -->
-                      <figure class="item" data-groups='["all","media"]'>
-                        <a href="images/portfolio/full/1.jpg" class="lightbox" title="Duis Eu Eros Viverra">
-                          <img src="images/portfolio/12.jpg" alt="">
-                          <div>
-                            <h5 class="name">Project Name</h5>
-                            <small>Media</small>
-                            <i class="fa fa-file-text-o"></i>
-                          </div>
-                        </a>
-                      </figure>
-                      <!-- /Portfolio Item 12 -->
+                      
                     </div>
                     <!-- /Portfolio Grid -->
 
